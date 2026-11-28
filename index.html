@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eaf6fc">
+  <meta name="description" content="A little corner of the internet, made especially for Nadiya Munika Putri.">
+  <title>Happy Birthday, Nadiya — Naks Klipunk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kembali ke beranda">
+      <span class="brand-mark">N.</span><span class="brand-name">a little birthday story</span>
+    </a>
+    <nav class="glass-nav" aria-label="Navigasi utama">
+      <a class="nav-link is-active" href="#home">Home</a>
+      <a class="nav-link" href="#moments">Moments</a>
+      <a class="nav-link" href="#videos">Videos</a>
+      <a class="nav-link" href="#letter">Letter</a>
+      <a class="nav-link" href="#music">Music</a>
+    </nav>
+    <span class="header-note">28 · 11 · 26</span>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A PERSONAL BIRTHDAY EDITION <span class="eyebrow-line"></span></p>
+        <p class="hero-kicker">a day made a little more special</p>
+        <h1>Happy<br><em>Birthday,</em></h1>
+        <p class="hero-name">Nadiya Munika Putri<span class="name-period">.</span></p>
+        <p class="hero-description">A little corner of the internet, made especially for you.</p>
+        <a class="primary-cta" href="#moments"><span>Explore your little world</span><span aria-hidden="true">↗</span></a>
+        <p class="creator-line">Made with love by <strong>Naks Klipunk</strong></p>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Jam dan tanggal saat ini">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-sticker sticker-top">a beautiful<br>new chapter</div>
+        <div class="clock-card glass-panel">
+          <div class="clock-topline"><span>LOCAL TIMEPIECE</span><span class="live-dot">LIVE</span></div>
+          <p class="clock-date" id="clock-date">Memuat tanggal…</p>
+          <p class="clock-time" id="clock-time">00:00:00</p>
+          <div class="clock-bottom">
+            <label class="sr-only" for="timezone-select">Pilih zona waktu Indonesia</label>
+            <select id="timezone-select" class="timezone-select">
+              <option value="WIB">WIB · Jakarta</option>
+              <option value="WITA">WITA · Makassar</option>
+              <option value="WIT">WIT · Jayapura</option>
+            </select>
+            <span class="utc-offset" id="utc-offset">UTC+7</span>
+          </div>
+        </div>
+        <div class="hero-sticker sticker-bottom"><span>for</span><strong>you</strong><span>with care</span></div>
+        <div class="tiny-star star-one">✳</div><div class="tiny-star star-two">✧</div>
+      </div>
+      <div class="hero-footer"><span>SCROLL TO DISCOVER</span><span class="scroll-rule"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="intro-strip section-shell reveal">
+      <p class="strip-label">A NOTE FOR YOU</p>
+      <p class="strip-copy">Hari ini bukan sekadar tentang bertambahnya usia. Ini tentang semua hal yang sudah kamu lewati, semua versi dirimu yang terus bertumbuh, dan segala hal baik yang masih menunggumu.</p>
+      <span class="strip-signature">with affection, N.</span>
+    </section>
+
+    <section class="messages-section section-shell" id="moments">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">01 — LITTLE REMINDERS</p><h2>Words to keep<br><em>close.</em></h2></div>
+        <p class="section-aside">35 little thoughts, collected<br>for your new chapter.</p>
+      </div>
+      <div class="message-layout" id="message-grid" aria-label="Kumpulan pesan ulang tahun">
+        <!-- Messages are rendered from the curated collection in script.js. -->
+      </div>
+      <p class="section-footnote">A small collection of things I hope you never forget. <span>✳</span></p>
+    </section>
+
+    <section class="gallery-section section-shell" id="videos">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">02 — MOVING MEMORIES</p><h2>Little scenes,<br><em>lasting feelings.</em></h2></div>
+        <p class="section-aside">Two moving frames.<br>Each one has its own story.</p>
+      </div>
+      <div class="video-gallery" id="video-gallery">
+        <article class="video-feature media-item" data-media-type="video" data-src="assets/videos/video-01.mp4" data-ratio="4 / 3">
+          <div class="video-frame ratio-4-3">
+            <video class="gallery-video" preload="metadata" playsinline controls aria-label="Video kenangan pertama">
+              <source src="assets/videos/video-01.mp4" type="video/mp4">
+            </video>
+            <button class="video-expand" type="button" aria-label="Buka video pertama">↗</button>
+          </div>
+          <div class="media-caption"><span>FILM STUDY · 01</span><strong>A moment in motion</strong><span class="media-ratio">4:3</span></div>
+        </article>
+        <article class="video-feature video-feature-wide media-item" data-media-type="video" data-src="assets/videos/video-02.mp4" data-ratio="16 / 9">
+          <div class="video-frame ratio-16-9">
+            <video class="gallery-video" preload="metadata" playsinline controls aria-label="Video kenangan kedua">
+              <source src="assets/videos/video-02.mp4" type="video/mp4">
+            </video>
+            <button class="video-expand" type="button" aria-label="Buka video kedua">↗</button>
+          </div>
+          <div class="media-caption"><span>FILM STUDY · 02</span><strong>Another lovely memory</strong><span class="media-ratio">16:9</span></div>
+        </article>
+      </div>
+      <p class="media-empty-note" id="video-empty" hidden>Two little films will find their place here once your videos are added.</p>
+    </section>
+
+    <section class="photos-section section-shell" id="photos">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">03 — THE PHOTO ALBUM</p><h2>Collected<br><em>in frames.</em></h2></div>
+        <p class="section-aside">Eleven photographs.<br>A gallery of little moments.</p>
+      </div>
+      <div class="photo-gallery" id="photo-gallery">
+        <figure class="photo-card photo-tall" data-media-type="image" data-src="assets/images/photo-01.jpg"><img src="assets/images/photo-01.jpg" alt="Foto kenangan 01" loading="lazy"><figcaption><span>01</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-tall photo-offset" data-media-type="image" data-src="assets/images/photo-02.jpg"><img src="assets/images/photo-02.jpg" alt="Foto kenangan 02" loading="lazy"><figcaption><span>02</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-tall" data-media-type="image" data-src="assets/images/photo-03.jpg"><img src="assets/images/photo-03.jpg" alt="Foto kenangan 03" loading="lazy"><figcaption><span>03</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-tall photo-offset" data-media-type="image" data-src="assets/images/photo-04.jpg"><img src="assets/images/photo-04.jpg" alt="Foto kenangan 04" loading="lazy"><figcaption><span>04</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-tall" data-media-type="image" data-src="assets/images/photo-05.jpg"><img src="assets/images/photo-05.jpg" alt="Foto kenangan 05" loading="lazy"><figcaption><span>05</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-tall photo-offset" data-media-type="image" data-src="assets/images/photo-06.jpg"><img src="assets/images/photo-06.jpg" alt="Foto kenangan 06" loading="lazy"><figcaption><span>06</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-landscape" data-media-type="image" data-src="assets/images/photo-07.jpg"><img src="assets/images/photo-07.jpg" alt="Foto kenangan 07" loading="lazy"><figcaption><span>07</span><span>a wider view</span></figcaption></figure>
+        <figure class="photo-card photo-portrait" data-media-type="image" data-src="assets/images/photo-08.jpg"><img src="assets/images/photo-08.jpg" alt="Foto kenangan 08" loading="lazy"><figcaption><span>08</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-portrait photo-offset" data-media-type="image" data-src="assets/images/photo-09.jpg"><img src="assets/images/photo-09.jpg" alt="Foto kenangan 09" loading="lazy"><figcaption><span>09</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-portrait" data-media-type="image" data-src="assets/images/photo-10.jpg"><img src="assets/images/photo-10.jpg" alt="Foto kenangan 10" loading="lazy"><figcaption><span>10</span><span>little moment</span></figcaption></figure>
+        <figure class="photo-card photo-portrait photo-offset" data-media-type="image" data-src="assets/images/photo-11.jpg"><img src="assets/images/photo-11.jpg" alt="Foto kenangan 11" loading="lazy"><figcaption><span>11</span><span>little moment</span></figcaption></figure>
+      </div>
+      <p class="media-empty-note" id="photo-empty" hidden>Your photographs will appear here when you add the eleven image files.</p>
+    </section>
+
+    <section class="letter-section section-shell" id="letter">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">04 — FROM MY HEART</p><h2>A letter,<br><em>just for you.</em></h2></div>
+        <p class="section-aside">Some words deserve<br>a little more room.</p>
+      </div>
+      <article class="vintage-letter reveal">
+        <div class="paper-roll paper-roll-top" aria-hidden="true"></div>
+        <div class="letter-content">
+          <div class="letter-meta"><span>PERSONAL LETTER</span><span>28 · 11 · 2026</span></div>
+          <p class="letter-salutation">happy birthday, my love.</p>
+          <div class="letter-body">
+            <p>selamat bertambah usia, perempuan yang selalu memiliki tempat istimewa dalam hidupku. aku berharap di usia yang baru ini, kehidupan memberimu lebih banyak alasan untuk tersenyum, kesempatan untuk berkembang, dan hal-hal baik yang selama ini kamu nantikan.</p>
+            <p>aku juga ingin mengapresiasi dirimu karena sudah sejauh ini bertahan. terima kasih sudah tetap kuat melewati berbagai ujian kehidupan, bahkan pada hari-hari yang mungkin tidak selalu mudah untuk dijalani. i'm genuinely proud of you, not only for the things you've achieved, but also for the strength you've shown along the way. semoga kamu tidak pernah lupa bahwa dirimu sudah melakukan banyak hal dengan baik.</p>
+            <p>dan satu hal lagi, jangan terlalu sering overthinking, ya. tidak semua hal harus dipikirkan berulang kali, tidak semua kemungkinan buruk akan menjadi kenyataan. sometimes, you just need to breathe, trust yourself, and let things unfold naturally. jangan terlalu keras terhadap dirimu sendiri, kamu juga berhak menikmati hidup dengan tenang.</p>
+            <p>terima kasih sudah menjadi bagian dari hari-hariku. aku mungkin tidak selalu pandai mengungkapkan perasaan, tetapi aku ingin kamu tahu bahwa kehadiranmu sangat berarti bagiku. aku akan selalu berusaha mencintaimu melalui tindakan, kesabaran, dan ketulusan, not just through words.</p>
+            <p>aku akan selalu mencintaimu, today, tomorrow, and in every chapter that life has yet to write for us. semoga kita terus bertumbuh bersama, saling memahami, dan menemukan lebih banyak alasan untuk bahagia.</p>
+            <p>once again, happy birthday, sweetheart. may life be gentle to you, may your heart find peace, and may beautiful things find their way to you. i love you, endlessly.</p>
+          </div>
+          <div class="letter-signoff"><span>with all my affection,</span><strong>Naks Klipunk</strong></div>
+        </div>
+        <div class="paper-roll paper-roll-bottom" aria-hidden="true"></div>
+      </article>
+    </section>
+
+    <section class="music-section section-shell" id="music">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">05 — A SONG FOR THIS DAY</p><h2>Press play,<br><em>stay awhile.</em></h2></div>
+        <p class="section-aside">A little soundtrack<br>for a lovely day.</p>
+      </div>
+      <div class="music-stage reveal">
+        <div class="music-copy">
+          <p class="music-overline">NOW PLAYING · A DEDICATION</p>
+          <h3>All About<br><em>You, Babe.</em></h3>
+          <p class="music-artist">Sal Priadi</p>
+          <p class="music-note">Putar saat kamu ingin menikmati sedikit jeda. Let the music keep you company.</p>
+        </div>
+        <div class="cassette-wrap">
+          <div class="cassette" id="cassette">
+            <div class="cassette-label"><span>NAKS KLIPUNK PRESENTS</span><strong>ALL ABOUT YOU, BABE.</strong><small>SAL PRIADI · SIDE A</small></div>
+            <div class="cassette-window">
+              <div class="reel reel-left"><span></span><span></span><span></span><span></span></div>
+              <div class="tape-line"></div>
+              <div class="reel reel-right"><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="cassette-bottom"><span>HIGH POSITION</span><span>TYPE I · 90 MIN</span><span>MADE WITH CARE</span></div>
+            <div class="cassette-screw screw-a"></div><div class="cassette-screw screw-b"></div>
+          </div>
+          <div class="player-controls">
+            <button class="player-button" id="play-button" type="button" aria-label="Putar musik"><span id="play-icon">▶</span></button>
+            <div class="track-controls">
+              <div class="track-times"><span id="current-time">0:00</span><span id="duration">0:00</span></div>
+              <label class="sr-only" for="music-progress">Posisi lagu</label>
+              <input id="music-progress" type="range" min="0" max="100" value="0" step="0.1">
+              <p class="player-status" id="player-status">Audio siap diputar setelah file ditambahkan.</p>
+            </div>
+          </div>
+          <audio id="birthday-audio" preload="metadata">
+            <source src="assets/audio/all-about-you-babe.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer section-shell">
+      <div class="footer-top"><span>END OF THIS LITTLE STORY</span><span>MADE FOR NADIYA MUNIKA PUTRI</span></div>
+      <p class="footer-big">Keep becoming<br><em>your favorite self.</em></p>
+      <div class="footer-bottom"><span>With love, Naks Klipunk.</span><a href="#home">Back to the beginning ↑</a><span>© 2026</span></div>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Penampil media">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Tutup">×</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Media sebelumnya">‹</button>
+    <div class="lightbox-content" id="lightbox-content"></div>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Media berikutnya">›</button>
+    <p class="lightbox-counter" id="lightbox-counter"></p>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
